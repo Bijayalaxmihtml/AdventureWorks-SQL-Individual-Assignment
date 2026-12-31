@@ -39,21 +39,4 @@ If the connection fails, you get an error code (SQLSTATE) and no other details. 
 
 The last cell closes the database connection.
 
-## Project contents
-
-## The project includes:
-
-1. Sales by product category.
-
-2. Monthly sales analysis.
-
-3. Sales by region and unique customers.
-
-4. SQL queries and Python code.
-
-5. Result tables and charts.
-
-6. Validation checks to compare sales totals.
-
-7. A reusable Python function for comparing sales periods.
 
